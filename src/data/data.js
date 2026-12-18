@@ -22,6 +22,33 @@ export default [
   },
   {
     type: "work",
+    name: "Swiss Emergency Lighting Sàrl",
+    location: "Vevey, Suisse",
+    title: "Technician & Partner",
+    start: "09/2025",
+    end: "Today",
+    image: "companies/e-lighting.png",
+    links: [
+      {
+        name: "Swiss Emergency Lighting Sàrl",
+        url: "https://e-lighting.ch/",
+      },
+    ],
+  },
+  {
+    type: "work",
+    name: "CPNV",
+    location: "Sainte-Croix, Suisse",
+    title: "Substitute IT Teacher",
+    start: "11/2026",
+    end: "01/2027",
+    description:
+      "One afternoon per week, I gave programming lessons to the CPNV apprentices.",
+    image: "companies/cpnv.png",
+    skills: [{ name: "Python", icon: "python.svg" }],
+  },
+  {
+    type: "work",
     name: "Open Net Sàrl",
     location: "Lausanne, Suisse",
     title: "Senior Odoo Analyst-Developer",
