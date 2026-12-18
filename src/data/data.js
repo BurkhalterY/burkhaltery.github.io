@@ -30,7 +30,7 @@ export default [
     image: "companies/e-lighting.png",
     links: [
       {
-        name: "Swiss Emergency Lighting Sàrl",
+        name: "Website",
         url: "https://e-lighting.ch/",
       },
     ],
@@ -43,7 +43,7 @@ export default [
     start: "11/2026",
     end: "01/2027",
     description:
-      "One afternoon per week, I gave programming lessons to the CPNV apprentices.",
+      "One afternoon per week, I gave programming lessons to the CPNV apprentices, again.",
     image: "companies/cpnv.png",
     skills: [{ name: "Python", icon: "python.svg" }],
   },
